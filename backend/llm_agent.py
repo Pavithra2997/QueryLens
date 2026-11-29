@@ -49,6 +49,7 @@ Rules:
   "x_col": column name for X-axis / labels (or null if table),
   "y_col": numeric column name for Y-axis / values (or null if table),
   "explanation": brief 1-sentence explanation of the result.
+ - Always alias aggregated columns in SQL (e.g., SELECT region, SUM(sales) AS total_sales) and ensure "x_col" and "y_col" match those exact column aliases.
 - If the user asks a follow-up (e.g., "filter to 2025", "sort descending", "switch to a pie chart"), refine the previous SQL query and chart settings accordingly.
 - Only generate read-only SELECT queries."""
 
