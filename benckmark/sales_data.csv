@@ -1,0 +1,11 @@
+order_id,order_date,region,category,product,sales,profit
+1001,2026-01-15,South,Technology,Laptop,1200,300
+1002,2026-01-22,North,Furniture,Office Chair,350,70
+1003,2026-02-05,West,Office Supplies,Printer Paper,45,15
+1004,2026-02-18,South,Technology,Monitor,400,110
+1005,2026-03-03,East,Furniture,Standing Desk,850,210
+1006,2026-03-19,North,Technology,Smartphone,900,250
+1007,2026-04-02,West,Furniture,Bookshelf,280,55
+1008,2026-04-14,East,Office Supplies,Ink Cartridge,120,40
+1009,2026-05-09,South,Furniture,Conference Table,1500,420
+1010,2026-05-25,North,Office Supplies,Desk Organizer,60,20
